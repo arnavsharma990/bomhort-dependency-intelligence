@@ -1,0 +1,43 @@
+{
+  "facts": [
+    {"subject": "pkg:npm/lodash@4.17.20", "kind": "versions", "source": "deps.dev", "status": "ok",
+     "value": {"versions": ["4.17.20", "4.17.21"]}},
+    {"subject": "pkg:npm/lodash@4.17.20", "kind": "publication", "source": "registry", "status": "ok",
+     "value": {"deprecated": false, "message": ""}},
+
+    {"subject": "pkg:npm/request@2.88.2", "kind": "versions", "source": "deps.dev", "status": "ok",
+     "value": {"versions": ["2.88.2"]}},
+    {"subject": "pkg:npm/request@2.88.2", "kind": "publication", "source": "registry", "status": "ok",
+     "value": {"deprecated": true, "message": "request has been deprecated"}},
+
+    {"subject": "pkg:pypi/django@4.1.0", "kind": "versions", "source": "deps.dev", "status": "ok",
+     "value": {"versions": ["4.1.0", "4.2.0", "5.0.6"]}},
+    {"subject": "pkg:pypi/django@4.1.0", "kind": "eol", "source": "endoflife.date", "status": "ok",
+     "value": {"product": "django", "cycle": "4.1", "latest": "4.1.8", "lts": false, "eol": "2023-12-01", "eol_reached": true}},
+    {"subject": "pkg:pypi/django@4.1.0", "kind": "publication", "source": "registry", "status": "ok",
+     "value": {"yanked": false, "reason": ""}},
+
+    {"subject": "pkg:pypi/pyjwt@1.0.0", "kind": "versions", "source": "deps.dev", "status": "ok",
+     "value": {"versions": ["1.0.0", "1.7.1", "2.8.0"]}},
+    {"subject": "pkg:pypi/pyjwt@1.0.0", "kind": "publication", "source": "registry", "status": "ok",
+     "value": {"yanked": true, "reason": "broken release"}},
+
+    {"subject": "pkg:maven/org.springframework.boot/spring-boot@2.7.0", "kind": "versions", "source": "deps.dev", "status": "ok",
+     "value": {"versions": ["2.7.0", "3.2.0"]}},
+    {"subject": "pkg:maven/org.springframework.boot/spring-boot@2.7.0", "kind": "eol", "source": "endoflife.date", "status": "ok",
+     "value": {"product": "spring-boot", "cycle": "2.7", "latest": "2.7.18", "lts": false, "eol": "2023-11-24", "eol_reached": true}},
+
+    {"subject": "pkg:golang/stdlib@1.20.0", "kind": "versions", "source": "deps.dev", "status": "ok",
+     "value": {"versions": ["1.20.0", "1.21.5"]}},
+    {"subject": "pkg:golang/stdlib@1.20.0", "kind": "eol", "source": "endoflife.date", "status": "ok",
+     "value": {"product": "go", "cycle": "1.20", "latest": "1.20.14", "lts": false, "eol": "2024-02-06", "eol_reached": true}},
+
+    {"subject": "pkg:cargo/serde@1.0.0", "kind": "versions", "source": "deps.dev", "status": "ok",
+     "value": {"versions": ["1.0.0", "1.0.200"]}},
+
+    {"subject": "pkg:deb/debian/openssl@3.0.11-1?distro=debian-12", "kind": "versions", "source": "deps.dev", "status": "ok",
+     "value": {"versions": ["3.0.11-1"]}},
+    {"subject": "pkg:deb/debian/openssl@3.0.11-1?distro=debian-12", "kind": "eol", "source": "endoflife.date", "status": "ok",
+     "value": {"product": "debian", "cycle": "12", "latest": "12.9", "lts": false}}
+  ]
+}
